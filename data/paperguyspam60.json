@@ -4,17 +4,9 @@
     "name": "Paperguy SPAM 60fps",
     "author": "Th35pik3s",
     "creators": ["Th35pik3s"],
-    "verifier": "doli4",
-    "verification": "https://youtu.be/o5FqsO1j4KE?si=isJatOgGQxsBB3qQ",
+    "verifier": "hate",
+    "verification": "https://youtu.be/KRExMNfqvmk?si=CMoh6kUNt0fJ_DDw",
     "percentToQualify": 100,
     "cpscap": "15",
     "method": "Alternating",
     "records": [
-        {
-         "user": "hate",
-            "link": "https://youtu.be/KRExMNfqvmk?si=CMoh6kUNt0fJ_DDw",
-            "percent": 100,
-            "hz": 60
-        }
-    ]
-}
